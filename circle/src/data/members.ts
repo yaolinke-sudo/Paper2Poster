@@ -1,0 +1,132 @@
+import type { Member } from "../types";
+
+/** Sample members for the prototype — labeled as sample data in the UI. */
+export const MEMBERS: Member[] = [
+  {
+    id: "m1",
+    name: "沈澄",
+    nameEn: "Chen Shen",
+    title: "管理合伙人",
+    org: "北辰资本",
+    city: "上海 / 新加坡",
+    industries: ["私募股权", "消费科技", "跨境"],
+    bio: "专注成长期消费与跨境品牌。过去十年完成 40+ 笔投资，偏好能把供应链与品牌叙事同时做透的创始人。",
+    offers: ["成长期融资对接", "东南亚渠道引荐", "董事会治理 sparring"],
+    seeks: ["具备全球供应链能力的消费品牌", "家族办公室联合投资机会"],
+    image:
+      "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=1200&q=80&auto=format&fit=crop",
+  },
+  {
+    id: "m2",
+    name: "林予安",
+    nameEn: "Yuan Lin",
+    title: "创始人 & CEO",
+    org: "澄空生物",
+    city: "北京 / 波士顿",
+    industries: ["生物科技", "深科技", "医疗"],
+    bio: "MIT 背景，正在把一项免疫平台从实验室推到临床。需要懂硬科技节奏、又能陪跑十年的同行者。",
+    offers: ["前沿管线深度解读", "中美双岸人才网络", "科研合作入口"],
+    seeks: ["耐心资本与战略产业方", "有制药运营经验的顾问"],
+    image:
+      "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=1200&q=80&auto=format&fit=crop",
+  },
+  {
+    id: "m3",
+    name: "周晏",
+    nameEn: "Yan Zhou",
+    title: "首席投资官",
+    org: "赫里家族办公室",
+    city: "香港",
+    industries: ["家族办公室", "另类资产", "艺术"],
+    bio: "管理跨代资产配置，同时运营私人艺术收藏与影响力项目。对「可长期共席」的人极度挑剔。",
+    offers: ["跨资产配置视角", "私人收藏圈层", "慈善与影响力结构设计"],
+    seeks: ["非交易型长期伙伴", "高质量线下小局"],
+    image:
+      "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=1200&q=80&auto=format&fit=crop",
+  },
+  {
+    id: "m4",
+    name: "顾清禾",
+    nameEn: "Qinghe Gu",
+    title: "合伙人",
+    org: "观象律师事务所",
+    city: "深圳 / 纽约",
+    industries: ["跨境并购", "合规", "科技法"],
+    bio: "常年处理中美跨境交易与创始人治理结构。相信好的人脉来自把难事做成之后的信任沉淀。",
+    offers: ["交易结构设计", "合规路径梳理", "跨境团队协作"],
+    seeks: ["准备出海或回流的创始人", "需要安静专业 sparring 的决策者"],
+    image:
+      "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=1200&q=80&auto=format&fit=crop",
+  },
+  {
+    id: "m5",
+    name: "韩砺",
+    nameEn: "Li Han",
+    title: "联创",
+    org: "叠石科技",
+    city: "杭州",
+    industries: ["企业软件", "AI 应用", "B2B"],
+    bio: "两次创业退出。现在在做面向高端制造的工业 AI。圈子不求大，求每一次连接都能带来真实资源。",
+    offers: ["产品与增长诊断", "制造企业客户引荐", "连续创业者社区"],
+    seeks: ["产业资本与标杆客户", "懂制造现场的技术合伙人"],
+    image:
+      "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=1200&q=80&auto=format&fit=crop",
+  },
+  {
+    id: "m6",
+    name: "叶昭",
+    nameEn: "Zhao Ye",
+    title: "创意总监 / 主理人",
+    org: "无界工作室",
+    city: "东京 / 成都",
+    industries: ["品牌", "文化", "奢侈品"],
+    bio: "为高净值品牌与私人会所做空间与叙事。对「只谈钱不谈审美」的连接没有兴趣。",
+    offers: ["品牌叙事与视觉体系", "私密活动策划", "东亚设计网络"],
+    seeks: ["有品位的品牌主理人", "愿为长期美学投资的客户"],
+    image:
+      "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=1200&q=80&auto=format&fit=crop",
+  },
+  {
+    id: "m7",
+    name: "梁溯",
+    nameEn: "Su Liang",
+    title: "董事总经理",
+    org: "远航投行",
+    city: "香港 / 伦敦",
+    industries: ["投行", "新能源", "基础设施"],
+    bio: "专注新能源与基础设施跨境融资。习惯在交易之外，先判断对方是否值得长期同桌。",
+    offers: ["跨境融资路径", "产业方与资金方撮合", "项目尽调网络"],
+    seeks: ["优质项目方", "主权与养老金类长期资金"],
+    image:
+      "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1200&q=80&auto=format&fit=crop",
+  },
+  {
+    id: "m8",
+    name: "程晚舟",
+    nameEn: "Wanzhou Cheng",
+    title: "创始合伙人",
+    org: "白露教育基金",
+    city: "纽约 / 上海",
+    industries: ["教育", "影响力投资", "非营利"],
+    bio: "从华尔街转到教育与影响力投资。正在搭建跨代高净值家庭的学习与传承社群。",
+    offers: ["下一代培养项目", "影响力投资共学", "跨代家庭治理对话"],
+    seeks: ["认同长期主义的同行者", "愿共建封闭社群的成员"],
+    image:
+      "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=1200&q=80&auto=format&fit=crop",
+  },
+];
+
+export const SELF_PROFILE: Member = {
+  id: "self",
+  name: "你",
+  nameEn: "You",
+  title: "成员",
+  org: "CIRCLE",
+  city: "待完善",
+  industries: ["人脉网络"],
+  bio: "完善你的简介、可提供的资源与正在寻找的连接，让匹配更精准。",
+  offers: ["待填写"],
+  seeks: ["待填写"],
+  image:
+    "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=1200&q=80&auto=format&fit=crop",
+};
