@@ -8,9 +8,9 @@ export function Landing({ onEnter }: Props) {
       <div className="landing-bg" aria-hidden />
       <div className="landing-content">
         <h1 className="landing-brand">CIRCLE</h1>
-        <p className="landing-headline">高门槛人脉网络<br />不分性别的纯粹社交</p>
+        <p className="landing-headline">滑动连接，积累人脉。</p>
         <p className="landing-sub">
-          滑动连接同频的决策者、创始人与资本——为积累资源网络而生，不是相亲。
+          高门槛、不分性别的纯粹社交——连接同频决策者、创始人与资本，不是相亲。
         </p>
         <button type="button" className="landing-cta" onClick={onEnter}>
           进入社群

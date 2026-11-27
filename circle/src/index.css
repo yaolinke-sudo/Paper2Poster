@@ -186,7 +186,7 @@ img {
   font-weight: 400;
   line-height: 1.35;
   margin: 0 0 0.75rem;
-  max-width: 18ch;
+  max-width: 12ch;
   text-wrap: pretty;
   animation: rise 0.9s var(--ease-out) 0.12s both;
 }
